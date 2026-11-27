@@ -1,0 +1,1179 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AKILI SNEAKERS by Gedeon Habimana. Découvrez notre collection de chaussures pour hommes et femmes.">
+  <title>AKILI SNEAKERS | by Gedeon Habimana</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --black: #101014;
+      --dark: #191920;
+      --purple: #8b5cf6;
+      --purple-light: #b99bff;
+      --white: #ffffff;
+      --gray: #777781;
+      --background: #f5f5f8;
+      --line: #e7e7ed;
+      --green: #168d54;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--background);
+      color: var(--black);
+    }
+
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+
+    .top-strip {
+      background: var(--purple);
+      color: white;
+      padding: 9px 12px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    header {
+      background: var(--black);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid #2c2c35;
+    }
+
+    .navbar {
+      max-width: 1250px;
+      margin: auto;
+      padding: 17px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo { line-height: 1; }
+
+    .logo-main {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 31px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .logo-main span { color: var(--purple-light); }
+
+    .logo-sub {
+      font-size: 10px;
+      color: #c2b4e6;
+      letter-spacing: 3px;
+      margin-top: 6px;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav-links a {
+      color: #eeeeF4;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .nav-links a:hover { color: var(--purple-light); }
+
+    .cart-open {
+      background: var(--purple);
+      color: white;
+      border: 0;
+      padding: 12px 17px;
+      border-radius: 7px;
+      font-weight: 800;
+      font-size: 12px;
+    }
+
+    .cart-count {
+      background: white;
+      color: var(--purple);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      height: 21px;
+      width: 21px;
+      margin-left: 5px;
+    }
+
+    .hero {
+      max-width: 1250px;
+      padding: 25px 5% 55px;
+      margin: auto;
+    }
+
+    .hero-box {
+      min-height: 520px;
+      border-radius: 16px;
+      overflow: hidden;
+      background:
+        linear-gradient(90deg, rgba(10,10,16,.96), rgba(10,10,16,.76), rgba(10,10,16,.13)),
+        url('https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=1800&q=85') center/cover;
+      display: flex;
+      align-items: center;
+      padding: 55px;
+      color: white;
+    }
+
+    .hero-content { max-width: 580px; }
+
+    .hero-label {
+      color: var(--purple-light);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 4px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(55px, 8vw, 100px);
+      font-weight: 900;
+      line-height: .91;
+      text-transform: uppercase;
+      margin-bottom: 23px;
+    }
+
+    .hero h1 span { color: var(--purple-light); }
+
+    .hero p {
+      color: #dedee8;
+      max-width: 430px;
+      line-height: 1.8;
+      font-size: 14px;
+    }
+
+    .hero-button {
+      display: inline-block;
+      text-decoration: none;
+      margin-top: 28px;
+      padding: 15px 25px;
+      background: var(--purple);
+      color: white;
+      border-radius: 5px;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .section {
+      max-width: 1250px;
+      margin: 0 auto 65px;
+      padding: 0 5%;
+    }
+
+    .section-top {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .section-tag {
+      color: var(--purple);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 43px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px;
+    }
+
+    .category-card {
+      min-height: 190px;
+      border-radius: 12px;
+      position: relative;
+      overflow: hidden;
+      color: white;
+      text-decoration: none;
+      background: var(--dark);
+      display: flex;
+      align-items: end;
+      padding: 22px;
+    }
+
+    .category-card img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .6;
+      transition: transform .35s;
+    }
+
+    .category-card:hover img { transform: scale(1.08); }
+
+    .category-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(transparent, rgba(0,0,0,.8));
+    }
+
+    .category-text {
+      position: relative;
+      z-index: 1;
+    }
+
+    .category-text strong {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 30px;
+      text-transform: uppercase;
+    }
+
+    .category-text small {
+      display: block;
+      margin-top: 5px;
+      color: #ded8ee;
+      font-size: 11px;
+    }
+
+    .shop-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .search {
+      flex: 1;
+      min-width: 210px;
+      max-width: 380px;
+    }
+
+    .search input {
+      width: 100%;
+      padding: 14px 17px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: white;
+      outline: none;
+    }
+
+    .filter-list {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      border: 1px solid var(--line);
+      padding: 11px 16px;
+      border-radius: 5px;
+      background: white;
+      color: var(--black);
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: var(--black);
+      color: white;
+      border-color: var(--black);
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .product {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .product:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(20,20,30,.1);
+    }
+
+    .product-img-wrap {
+      position: relative;
+      background: #e9e8ee;
+    }
+
+    .product img {
+      width: 100%;
+      height: 235px;
+      display: block;
+      object-fit: cover;
+    }
+
+    .product-label {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 7px 10px;
+      background: var(--purple);
+      color: white;
+      font-size: 9px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      border-radius: 3px;
+    }
+
+    .product-info { padding: 16px; }
+
+    .product-audience {
+      color: var(--purple);
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .product h3 {
+      font-size: 14px;
+      margin: 8px 0;
+      min-height: 34px;
+    }
+
+    .product-description {
+      color: var(--gray);
+      font-size: 11px;
+      line-height: 1.6;
+      min-height: 34px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: 900;
+      margin: 13px 0;
+    }
+
+    .add-button {
+      width: 100%;
+      padding: 12px;
+      background: var(--black);
+      color: white;
+      border: 0;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .add-button:hover { background: var(--purple); }
+
+    .empty-result {
+      grid-column: 1/-1;
+      padding: 40px;
+      text-align: center;
+      color: var(--gray);
+    }
+
+    .promo {
+      background: var(--black);
+      color: white;
+      border-radius: 14px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .promo h2 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 46px;
+      line-height: 1;
+      text-transform: uppercase;
+    }
+
+    .promo h2 span { color: var(--purple-light); }
+
+    .promo p {
+      color: #d3d3dd;
+      font-size: 13px;
+      line-height: 1.9;
+      margin-top: 15px;
+    }
+
+    .promo-list {
+      display: grid;
+      gap: 15px;
+      color: #eee;
+      font-size: 13px;
+    }
+
+    .contact {
+      background: white;
+      border: 1px solid var(--line);
+      padding: 40px 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 39px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .contact p {
+      color: var(--gray);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .whatsapp-link {
+      display: inline-block;
+      background: var(--green);
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      padding: 15px 23px;
+      margin-top: 20px;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    footer {
+      background: var(--black);
+      color: #c9c9d1;
+      text-align: center;
+      padding: 32px 15px;
+      line-height: 2;
+      font-size: 11px;
+    }
+
+    footer strong {
+      color: white;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+
+    /* PANIER */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,.6);
+      z-index: 90;
+      display: none;
+    }
+
+    .overlay.show { display: block; }
+
+    .cart-panel {
+      position: fixed;
+      z-index: 100;
+      top: 0;
+      right: -480px;
+      height: 100%;
+      width: min(450px, 100%);
+      background: white;
+      display: flex;
+      flex-direction: column;
+      transition: right .3s ease;
+    }
+
+    .cart-panel.open { right: 0; }
+
+    .cart-header {
+      padding: 21px;
+      background: var(--black);
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .cart-header h2 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 28px;
+      text-transform: uppercase;
+    }
+
+    .close-cart {
+      background: transparent;
+      border: 0;
+      color: white;
+      font-size: 30px;
+    }
+
+    .cart-items {
+      padding: 18px;
+      flex: 1;
+      overflow-y: auto;
+    }
+
+    .cart-row {
+      display: grid;
+      grid-template-columns: 67px 1fr auto;
+      gap: 12px;
+      align-items: center;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .cart-row img {
+      width: 67px;
+      height: 67px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .cart-row h4 { font-size: 12px; margin-bottom: 6px; }
+    .cart-row p { color: var(--purple); font-size: 12px; font-weight: 900; }
+
+    .quantity {
+      display: flex;
+      gap: 9px;
+      align-items: center;
+      margin-top: 8px;
+    }
+
+    .quantity button {
+      width: 25px;
+      height: 25px;
+      border: 1px solid var(--line);
+      background: var(--background);
+      border-radius: 4px;
+    }
+
+    .remove {
+      border: 0;
+      background: transparent;
+      color: #b52f45;
+      font-size: 11px;
+    }
+
+    .cart-footer {
+      padding: 20px;
+      border-top: 1px solid var(--line);
+      background: var(--background);
+    }
+
+    .total {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 900;
+    }
+
+    .checkout {
+      width: 100%;
+      border: 0;
+      padding: 15px;
+      margin-top: 13px;
+      border-radius: 5px;
+      background: var(--green);
+      color: white;
+      font-weight: 900;
+      font-size: 12px;
+    }
+
+    .clear {
+      width: 100%;
+      padding: 11px;
+      background: transparent;
+      border: 0;
+      color: #b52f45;
+      font-size: 11px;
+    }
+
+    .empty-cart {
+      text-align: center;
+      padding: 50px 15px;
+      color: var(--gray);
+      line-height: 2;
+    }
+
+    @media(max-width: 900px) {
+      .product-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
+      .nav-links { gap: 13px; }
+    }
+
+    @media(max-width: 620px) {
+      .navbar { padding: 14px 4%; }
+      .logo-main { font-size: 24px; }
+      .nav-links { display: none; }
+      .hero { padding: 15px 4% 40px; }
+      .hero-box { min-height: 420px; padding: 26px; }
+      .hero h1 { font-size: 66px; }
+      .section { padding: 0 4%; margin-bottom: 45px; }
+      .section-title { font-size: 36px; }
+      .category-grid { grid-template-columns: 1fr; }
+      .category-card { min-height: 155px; }
+      .product-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 11px; }
+      .product img { height: 165px; }
+      .product-info { padding: 11px; }
+      .product h3 { font-size: 12px; }
+      .product-description { font-size: 10px; }
+      .price { font-size: 15px; }
+      .add-button { font-size: 10px; padding: 11px 5px; }
+      .section-top { align-items: start; flex-direction: column; }
+      .promo { grid-template-columns: 1fr; padding: 27px; }
+      .promo h2 { font-size: 38px; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="top-strip">
+    AKILI SNEAKERS — Step Into Your Style
+  </div>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <div class="logo-main">AKILI <span>SNEAKERS</span></div>
+        <div class="logo-sub">by Gedeon Habimana</div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#home">Accueil</a>
+        <a href="#categories">Collections</a>
+        <a href="#shop">Boutique</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <button class="cart-open" onclick="openCart()">
+        🛒 PANIER <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-box">
+        <div class="hero-content">
+          <div class="hero-label">THE NEW COLLECTION</div>
+          <h1>MOVE<br>WITH <span>STYLE.</span></h1>
+          <p>
+            Découvrez une collection de chaussures sélectionnées
+            pour les hommes et les femmes qui aiment le confort,
+            la qualité et le style.
+          </p>
+          <a class="hero-button" href="#shop">EXPLORER LA COLLECTION →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-top">
+        <div>
+          <div class="section-tag">Find your look</div>
+          <h2 class="section-title">Nos collections</h2>
+        </div>
+      </div>
+
+      <div class="category-grid">
+        <a class="category-card" href="#shop" onclick="setCategory('Homme')">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80" alt="Chaussures homme">
+          <div class="category-text">
+            <strong>HOMME</strong>
+            <small>Découvrir la collection masculine →</small>
+          </div>
+        </a>
+
+        <a class="category-card" href="#shop" onclick="setCategory('Femme')">
+          <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80" alt="Chaussures femme">
+          <div class="category-text">
+            <strong>FEMME</strong>
+            <small>Découvrir la collection féminine →</small>
+          </div>
+        </a>
+
+        <a class="category-card" href="#shop" onclick="setCategory('Tous')">
+          <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=80" alt="Collection chaussures">
+          <div class="category-text">
+            <strong>TOUT VOIR</strong>
+            <small>Explorer tous les modèles →</small>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section-top">
+        <div>
+          <div class="section-tag">Choose your pair</div>
+          <h2 class="section-title">La boutique</h2>
+        </div>
+        <div id="productCount" style="font-size:12px;color:#777"></div>
+      </div>
+
+      <div class="shop-toolbar">
+        <div class="search">
+          <input id="searchInput" type="search"
+                 placeholder="Rechercher une chaussure..."
+                 oninput="renderProducts()">
+        </div>
+
+        <div class="filter-list">
+          <button class="filter-btn active" onclick="setCategory('Tous')">Tous</button>
+          <button class="filter-btn" onclick="setCategory('Homme')">Hommes</button>
+          <button class="filter-btn" onclick="setCategory('Femme')">Femmes</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="promo">
+        <div>
+          <div class="section-tag">AKILI SNEAKERS</div>
+          <h2>YOUR STYLE.<br><span>YOUR ENERGY.</span></h2>
+          <p>
+            Notre boutique met à l'honneur les chaussures pour hommes
+            et femmes. Trouvez le modèle qui correspond à votre
+            personnalité et à vos envies.
+          </p>
+        </div>
+        <div class="promo-list">
+          <div>✦ Des modèles pour hommes et femmes</div>
+          <div>✦ Plusieurs styles et couleurs</div>
+          <div>✦ Panier simple et pratique</div>
+          <div>✦ Commande directe sur WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="contact">
+        <div class="section-tag">Let's talk</div>
+        <h2>Besoin d'un renseignement ?</h2>
+        <p>
+          Pour connaître les tailles disponibles, les couleurs,
+          les disponibilités et les modalités de livraison,
+          contactez directement notre boutique.
+        </p>
+        <a class="whatsapp-link"
+           href="https://wa.me/243985022677?text=Bonjour%20AKILI%20SNEAKERS%2C%20je%20souhaite%20avoir%20des%20informations."
+           target="_blank" rel="noopener">
+          WHATSAPP : +243 985 022 677
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>AKILI SNEAKERS</strong><br>
+    by Gedeon Habimana<br>
+    Chaussures pour hommes et femmes<br>
+    WhatsApp : +243 985 022 677<br>
+    © 2026 AKILI SNEAKERS — Tous droits réservés.
+  </footer>
+
+  <div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h2>Mon panier</h2>
+      <button class="close-cart" onclick="closeCart()">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div class="total">
+        <span>Total</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="checkout" onclick="checkout()">
+        COMMANDER SUR WHATSAPP
+      </button>
+      <button class="clear" onclick="clearCart()">Vider mon panier</button>
+    </div>
+  </aside>
+
+  <script>
+    const WHATSAPP_NUMBER = "243985022677";
+
+    // Produits de démonstration et prix indicatifs en dollars.
+    const products = [
+      {
+        id: 1, name: "Air Street Red", audience: "Homme",
+        price: 45, label: "Tendance",
+        description: "Sneakers sport au style affirmé.",
+        image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 2, name: "Urban White", audience: "Homme",
+        price: 39, label: "Populaire",
+        description: "Un modèle blanc facile à assortir.",
+        image: "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 3, name: "Classic Leather", audience: "Homme",
+        price: 55, label: "Classique",
+        description: "Chaussures élégantes pour vos sorties.",
+        image: "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 4, name: "Sport Runner", audience: "Homme",
+        price: 42, label: "Sport",
+        description: "Confort et légèreté au quotidien.",
+        image: "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 5, name: "Black Motion", audience: "Homme",
+        price: 37, label: "Nouveau",
+        description: "Sneakers noires au design moderne.",
+        image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 6, name: "City Walk", audience: "Homme",
+        price: 48, label: "Élégant",
+        description: "Un style urbain et confortable.",
+        image: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 7, name: "Golden Step", audience: "Femme",
+        price: 43, label: "Chic",
+        description: "Une touche élégante pour vos tenues.",
+        image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 8, name: "Pink Comfort", audience: "Femme",
+        price: 35, label: "Tendance",
+        description: "Des chaussures légères et modernes.",
+        image: "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 9, name: "Elegant Heels", audience: "Femme",
+        price: 50, label: "Élégant",
+        description: "Des talons pour les occasions spéciales.",
+        image: "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 10, name: "White Fashion", audience: "Femme",
+        price: 40, label: "Nouveau",
+        description: "Sneakers blanches et tendance.",
+        image: "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 11, name: "Pink Sneakers", audience: "Femme",
+        price: 38, label: "Populaire",
+        description: "Un look frais et contemporain.",
+        image: "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 12, name: "Classic Sandals", audience: "Femme",
+        price: 27, label: "Confort",
+        description: "Sandales pratiques et élégantes.",
+        image: "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 13, name: "Power Trainer", audience: "Homme",
+        price: 52, label: "Sport",
+        description: "Une paire pour un style dynamique.",
+        image: "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 14, name: "Street Black", audience: "Homme",
+        price: 34, label: "Urbain",
+        description: "Un design discret et polyvalent.",
+        image: "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 15, name: "Royal Blue", audience: "Homme",
+        price: 46, label: "Nouveau",
+        description: "Un modèle coloré et original.",
+        image: "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 16, name: "Lady Classic", audience: "Femme",
+        price: 44, label: "Chic",
+        description: "Une paire féminine et raffinée.",
+        image: "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 17, name: "Daily Runner", audience: "Homme",
+        price: 33, label: "Confort",
+        description: "Pour vos déplacements quotidiens.",
+        image: "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 18, name: "Summer Sandals", audience: "Femme",
+        price: 25, label: "Été",
+        description: "Légèreté et liberté de mouvement.",
+        image: "https://images.unsplash.com/photo-1562273138-f46be4ebdf33?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 19, name: "Office Shoes", audience: "Homme",
+        price: 58, label: "Classique",
+        description: "Des chaussures adaptées au bureau.",
+        image: "https://images.unsplash.com/photo-1531310197839-ccf54634509e?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 20, name: "Fashion Heels", audience: "Femme",
+        price: 47, label: "Tendance",
+        description: "Une silhouette élégante et moderne.",
+        image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 21, name: "Active Sport", audience: "Homme",
+        price: 41, label: "Sport",
+        description: "Un modèle pour rester actif.",
+        image: "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 22, name: "Elegant Nude", audience: "Femme",
+        price: 53, label: "Élégant",
+        description: "Un modèle raffiné pour vos événements.",
+        image: "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 23, name: "Weekend Sneakers", audience: "Homme",
+        price: 36, label: "Urbain",
+        description: "Un style décontracté pour le week-end.",
+        image: "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=700&q=80"
+      },
+      {
+        id: 24, name: "Comfort Lady", audience: "Femme",
+        price: 32, label: "Confort",
+        description: "Une paire douce et pratique.",
+        image: "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=700&q=80"
+      }
+    ];
+
+    let category = "Tous";
+    let cart = [];
+
+    function money(value) {
+      return "$" + value.toFixed(2);
+    }
+
+    function renderProducts() {
+      const search = document.getElementById("searchInput").value.toLowerCase();
+
+      const filtered = products.filter(p => {
+        const matchCategory = category === "Tous" || p.audience === category;
+        const matchSearch = (p.name + " " + p.audience + " " + p.description)
+          .toLowerCase().includes(search);
+        return matchCategory && matchSearch;
+      });
+
+      document.getElementById("productCount").textContent =
+        filtered.length + " modèle(s) disponible(s) dans le catalogue";
+
+      const grid = document.getElementById("productGrid");
+
+      if (!filtered.length) {
+        grid.innerHTML = '<div class="empty-result">Aucun modèle trouvé. Essayez un autre mot.</div>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <article class="product">
+          <div class="product-img-wrap">
+            <img src="${p.image}" alt="${p.name}" loading="lazy"
+              onerror="this.src='https://placehold.co/600x500/191920/ffffff?text=AKILI+SNEAKERS'">
+            <span class="product-label">${p.label}</span>
+          </div>
+          <div class="product-info">
+            <div class="product-audience">${p.audience}</div>
+            <h3>${p.name}</h3>
+            <p class="product-description">${p.description}</p>
+            <div class="price">${money(p.price)}</div>
+            <button class="add-button" onclick="addToCart(${p.id})">
+              + Ajouter au panier
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function setCategory(value) {
+      category = value;
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.classList.toggle(
+          "active",
+          btn.textContent.trim() === (
+            value === "Tous" ? "Tous" :
+            value === "Homme" ? "Hommes" : "Femmes"
+          )
+        );
+      });
+
+      renderProducts();
+    }
+
+    function addToCart(id) {
+      const product = products.find(p => p.id === id);
+      const existing = cart.find(p => p.id === id);
+
+      if (existing) existing.quantity++;
+      else cart.push({ ...product, quantity: 1 });
+
+      saveCart();
+      renderCart();
+      openCart();
+    }
+
+    function changeQuantity(id, amount) {
+      const item = cart.find(p => p.id === id);
+      if (!item) return;
+
+      item.quantity += amount;
+
+      if (item.quantity <= 0) {
+        cart = cart.filter(p => p.id !== id);
+      }
+
+      saveCart();
+      renderCart();
+    }
+
+    function removeItem(id) {
+      cart = cart.filter(p => p.id !== id);
+      saveCart();
+      renderCart();
+    }
+
+    function saveCart() {
+      try {
+        localStorage.setItem("akiliSneakersCart", JSON.stringify(cart));
+      } catch (e) {}
+    }
+
+    function loadCart() {
+      try {
+        const saved = JSON.parse(localStorage.getItem("akiliSneakersCart") || "[]");
+        if (Array.isArray(saved)) cart = saved;
+      } catch (e) {
+        cart = [];
+      }
+    }
+
+    function renderCart() {
+      const container = document.getElementById("cartItems");
+      const count = cart.reduce((sum, p) => sum + p.quantity, 0);
+      const total = cart.reduce((sum, p) => sum + p.price * p.quantity, 0);
+
+      document.getElementById("cartCount").textContent = count;
+      document.getElementById("cartTotal").textContent = money(total);
+
+      if (!cart.length) {
+        container.innerHTML = `
+          <div class="empty-cart">
+            <div style="font-size:42px">👟</div>
+            <strong>Votre panier est vide.</strong><br>
+            Découvrez nos modèles et ajoutez vos favoris.
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = cart.map(p => `
+        <div class="cart-row">
+          <img src="${p.image}" alt="${p.name}">
+          <div>
+            <h4>${p.name} — ${p.audience}</h4>
+            <p>${money(p.price * p.quantity)}</p>
+            <div class="quantity">
+              <button onclick="changeQuantity(${p.id}, -1)">−</button>
+              <strong>${p.quantity}</strong>
+              <button onclick="changeQuantity(${p.id}, 1)">+</button>
+            </div>
+          </div>
+          <button class="remove" onclick="removeItem(${p.id})">Retirer</button>
+        </div>
+      `).join("");
+    }
+
+    function openCart() {
+      document.getElementById("cartPanel").classList.add("open");
+      document.getElementById("overlay").classList.add("show");
+    }
+
+    function closeCart() {
+      document.getElementById("cartPanel").classList.remove("open");
+      document.getElementById("overlay").classList.remove("show");
+    }
+
+    function clearCart() {
+      if (!cart.length) return;
+
+      if (confirm("Voulez-vous vraiment vider votre panier ?")) {
+        cart = [];
+        saveCart();
+        renderCart();
+      }
+    }
+
+    function checkout() {
+      if (!cart.length) {
+        alert("Votre panier est vide. Ajoutez d'abord un modèle.");
+        return;
+      }
+
+      const total = cart.reduce((sum, p) => sum + p.price * p.quantity, 0);
+
+      let message = "Bonjour AKILI SNEAKERS - by Gedeon Habimana !\n";
+      message += "Je souhaite commander les modèles suivants :\n\n";
+
+      cart.forEach(p => {
+        message += "• " + p.name + " (" + p.audience + ")\n";
+        message += "  Quantité : " + p.quantity + "\n";
+        message += "  Prix : " + money(p.price * p.quantity) + "\n\n";
+      });
+
+      message += "TOTAL : " + money(total) + "\n\n";
+      message += "Merci de me confirmer les tailles, les couleurs, la disponibilité et les modalités de livraison.";
+
+      const url = "https://wa.me/" + WHATSAPP_NUMBER +
+        "?text=" + encodeURIComponent(message);
+
+      window.open(url, "_blank");
+    }
+
+    loadCart();
+    renderProducts();
+    renderCart();
+  </script>
+</body>
+</html>
